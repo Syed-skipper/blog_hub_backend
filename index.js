@@ -7,9 +7,8 @@ const PORT = process.env.PORT || 5000;
 const url = process.env.MONGO_URI 
 // || "mongodb://localhost:27017/bloghub";
 app.use(cors({
-  origin: 'http://localhost:5173',
-  methods: ['GET', 'POST', 'PUT', 'DELETE'],
-  credentials: true
+  origin: "https://luminous-cobbler-cbc829.netlify.app",
+  credentials: true,
 }));
 app.use(express.json());
 
@@ -35,3 +34,4 @@ mongoose
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });
+
